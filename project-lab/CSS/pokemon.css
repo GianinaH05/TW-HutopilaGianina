@@ -1,0 +1,40 @@
+/* Search area */
+#searchForm {
+display: flex;
+gap: 0.5rem;
+margin: 1rem 0;
+}
+#queryInput {
+padding: 0.5rem;
+border-radius: 0.4rem;
+border: 1px solid white;
+flex: 1;
+}
+#searchBtn { padding: 0.5rem 1rem; cursor:
+pointer; }
+/* Status element */
+#status { min-height: 1.5rem; margin: 0.5rem 0; }
+/* Card grid */
+#results {
+display: grid;
+grid-template-columns: repeat(auto-fill,
+minmax(220px, 1fr));
+gap: 1rem;
+margin-top: 1rem;
+}
+.card {
+background-color: white;
+padding: 1rem;
+border: 1px solid black;
+border-radius: 1rem;
+}
+body {
+    background-color: rgb(12, 74, 161);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    margin: 0;
+
+    flex-direction: column;
+}

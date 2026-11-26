@@ -5,10 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galerie</title>
-    <link rel="stylesheet" href="../CSS/style.css">
-    <link rel="stylesheet" href="../CSS/home_style.css">
-    <link rel="stylesheet" href="../CSS/galerie.css">
-    <link rel="stylesheet" href="../CSS/cursor.css">
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'CSS/home_style.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'CSS/galerie.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'CSS/cursor.css' %}">
 </head>
 
 <body>
@@ -16,22 +17,22 @@
         <div class="container">
             <h1>Comunitatea de Tehnologii Web 2025</h1>
             <nav>
-                <a href="home.html">Acasă</a>
+                <a href="{% url 'home'%}">Acasă</a>
                 <a>Tehnologii</a>
-                <a href="galerie.html">Galerie</a>
-                <a href="universities.html">Facultati</a>
-                <a href="chatbot.html">ChatBox</a>
+                <a href="{% url 'galery'%}">Galerie</a>
+                <a href="{% url 'universities'%}">Facultati</a>
+                <a href="{% url 'chatbot'%}">ChatBot</a>
                 <a>Logout</a>
             </nav>
         </div>
     </header>
     <div class="carousel-container">
         <div class="carousel-view">
-            <img id="carousel-image" src="../MEDIA/UVTLOGO.png" alt="Carusel">
+            <img id="carousel-image" src="{% static 'MEDIA/UVTLOGO.png'%}" alt="Carusel">
         </div>
     </div>
-    <script src="../TS/cursor.js"></script>
-    <script type="module" src="../TS/galerie.js"></script>
+    <script src="{% static '/TS/cursor.js' %}"></script>
+    <script type="module" src="{% static 'TS/gg.js'%}"></script>
 </body>
 
 </html>

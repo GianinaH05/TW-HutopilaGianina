@@ -1,10 +1,10 @@
 export{}
 // Array cu imaginile din folderul ../MEDIA
 const images: string[] = [
-"../MEDIA/1.jpg",
-"../MEDIA/Photo.png",
-"../MEDIA/UVTLOGO.png",
-"../MEDIA/UVT2.jpg"// Exemplu de imagine
+"static/MEDIA/1.jpg",
+"static/MEDIA/Photo.png",
+"static/MEDIA/UVTLOGO.png",
+"static/MEDIA/UVT2.jpg"// Exemplu de imagine
 // Adauga tu inca 2-3 imagini
 ];
 // Obtinem elementul principal din DOM
