@@ -27,6 +27,7 @@ background-color: white;
 padding: 1rem;
 border: 1px solid black;
 border-radius: 1rem;
+justify-content: center;
 }
 body {
     background-color: rgb(12, 74, 161);
